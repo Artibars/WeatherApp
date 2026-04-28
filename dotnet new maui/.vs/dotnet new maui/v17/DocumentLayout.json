@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\borsuk_a\\WeatherApp\\dotnet new maui\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50AEB37B-5602-46D0-AC8E-EDC1F09D9B4D}|dotnet new maui\\dotnet new maui.csproj|c:\\users\\borsuk_a\\weatherapp\\dotnet new maui\\dotnet new maui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50AEB37B-5602-46D0-AC8E-EDC1F09D9B4D}|dotnet new maui\\dotnet new maui.csproj|solutionrelative:dotnet new maui\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50AEB37B-5602-46D0-AC8E-EDC1F09D9B4D}|dotnet new maui\\dotnet new maui.csproj|c:\\users\\borsuk_a\\weatherapp\\dotnet new maui\\dotnet new maui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{50AEB37B-5602-46D0-AC8E-EDC1F09D9B4D}|dotnet new maui\\dotnet new maui.csproj|solutionrelative:dotnet new maui\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\borsuk_a\\WeatherApp\\dotnet new maui\\dotnet new maui\\MainPage.xaml",
+              "RelativeDocumentMoniker": "dotnet new maui\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\borsuk_a\\WeatherApp\\dotnet new maui\\dotnet new maui\\MainPage.xaml",
+              "RelativeToolTip": "dotnet new maui\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T06:24:01.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\borsuk_a\\WeatherApp\\dotnet new maui\\dotnet new maui\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "dotnet new maui\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\borsuk_a\\WeatherApp\\dotnet new maui\\dotnet new maui\\MainPage.xaml.cs",
+              "RelativeToolTip": "dotnet new maui\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T06:23:40.987Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
